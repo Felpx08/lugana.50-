@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Laguna School</title>
+  <link rel="stylesheet" href="styleLogin.css">
+  <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+</head>
+<body>
+
+<!-- Círculos decorativos -->
+<div class="circle circle-1"></div>
+<div class="circle circle-2"></div>
+<div class="circle circle-3"></div>
+
+<!-- Conteúdo principal -->
+<div class="container">
+  <div class="login-card">
+
+    <!-- Lado esquerdo -->
+    <div class="side-panel">
+      <div class="logo-area">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135755.png" alt="Logo Laguna School">
+      </div>
+      <p class="welcome-text-small">BEM-VINDO à</p>
+      <div class="login-switch">
+        <h2>Laguna School</h2>
+      </div>
+    </div>
+
+    <!-- Lado direito -->
+    <div class="login-form-area">
+      <h1 class="main-title">FAÇA LOGIN</h1>
+
+      <form class="login-form" action="/login" method="GET">
+        <div class="input-group">
+          <i class="fa-solid fa-user"></i>
+          <input type="text" name="usuario" placeholder="Usuário" required>
+        </div>
+
+        <div class="input-group password-field">
+          <i class="fa-solid fa-lock"></i>
+          <input type="password" name="senha" placeholder="••••••••" required>
+          <i class="fa-solid fa-eye-slash hide-icon"></i>
+        </div>
+
+        <div class="options">
+          <div class="remember-me">
+            <input type="checkbox" id="remember">
+            <label for="remember">Lembrar</label>
+          </div>
+        </div>
+
+        <button type="submit" class="login-btn">Entrar</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

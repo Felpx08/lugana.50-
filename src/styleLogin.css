@@ -1,0 +1,266 @@
+/* Fonte moderna */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== FUNDO ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  background: linear-gradient(135deg, #e5e0f5 0%, #f7e9ff 100%);
+  overflow: hidden;
+  position: relative;
+}
+
+/* ===== CÍRCULOS ===== */
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-20px) translateX(15px); }
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(30px);
+  z-index: 0;
+  animation: float 12s ease-in-out infinite;
+}
+
+.circle-1 {
+  width: 500px;
+  height: 500px;
+  background: #a881ff;
+  bottom: -250px;
+  left: -250px;
+  animation-duration: 15s;
+}
+
+.circle-2 {
+  width: 400px;
+  height: 400px;
+  background: #ff5d8f;
+  bottom: -150px;
+  right: -200px;
+  animation-duration: 12s;
+}
+
+.circle-3 {
+  width: 350px;
+  height: 350px;
+  background: #7d7bff;
+  top: -150px;
+  right: 30%;
+  animation-duration: 18s;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+}
+
+/* ===== CARD ===== */
+.login-card {
+  width: 900px;
+  height: 550px;
+  display: flex;
+  border-radius: 25px;
+  position: relative;
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow:
+      0 15px 30px rgba(0, 0, 0, 0.1),
+      inset 0 0 30px rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.login-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== LADO ESQUERDO ===== */
+.side-panel {
+  flex-basis: 40%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+  color: #333;
+  text-align: center;
+}
+
+/* Logo com efeito */
+.logo-area {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.5s ease;
+}
+
+.logo-area img {
+  width: 90%;
+  height: auto;
+  transition: transform 0.6s ease;
+}
+
+.logo-area:hover img {
+  transform: rotate(10deg) scale(1.05);
+}
+
+.welcome-text-small {
+  font-weight: 300;
+  font-size: 1.1rem;
+  color: #555;
+}
+
+.login-switch h2 {
+  font-weight: 700;
+  font-size: 1.9rem;
+  color: #222;
+  letter-spacing: 1px;
+  margin-top: 10px;
+}
+
+/* ===== FORMULÁRIO ===== */
+.login-form-area {
+  flex-basis: 60%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.main-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #a881ff;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.input-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px 45px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.input-group input::placeholder {
+  color: #555;
+}
+
+.input-group input:focus {
+  outline: none;
+  border: 1px solid #a881ff;
+  box-shadow: 0 0 10px rgba(168, 129, 255, 0.3);
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.input-group i {
+  position: absolute;
+  color: #555;
+}
+
+.input-group i.fa-user,
+.input-group i.fa-lock {
+  left: 15px;
+}
+
+.input-group i.hide-icon {
+  right: 15px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.input-group i.hide-icon:hover {
+  color: #a881ff;
+}
+
+/* ===== OPÇÕES ===== */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #333;
+}
+
+/* ===== BOTÃO ===== */
+.login-btn {
+  background: linear-gradient(135deg, #a881ff, #7d7bff);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  padding: 12px 30px;
+  cursor: pointer;
+  transition: all 0.3s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(125, 123, 255, 0.4);
+}
+
+/* ===== RESPONSIVIDADE ===== */
+@media (max-width: 768px) {
+  .login-card {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  .side-panel {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .logo-area {
+    width: 100px;
+    height: 100px;
+  }
+
+  .login-form-area {
+    padding: 30px 20px;
+  }
+}
